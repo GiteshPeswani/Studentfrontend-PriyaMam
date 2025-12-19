@@ -1,0 +1,23 @@
+.container {
+  display: flex;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  width: 300px;
+}
+
+label {
+  margin-top: 8px;
+}
+
+input {
+  padding: 6px;
+  margin-top: 4px;
+}
+
+button {
+  margin-top: 12px;
+  padding: 8px;
+}

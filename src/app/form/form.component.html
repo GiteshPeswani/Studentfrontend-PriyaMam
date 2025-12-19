@@ -1,0 +1,18 @@
+<div class="container">
+    <form [formGroup]="registerform" (ngSubmit)="onsubmit()">
+<label for="firstName">firstName</label>
+<input type="text" name="firstName" id="firstName" formControlName="firstName">
+<label for="lastname">lastname</label>
+<input type="text" name="lastname" id="lastname" formControlName="lastname">
+<label for="email">email</label>
+<input type="email" name="email" id="email" formControlName="email">
+<label for="mobile">mobile</label>
+<input type="text" name="mobile" id="mobile" formControlName="mobile">
+<label for="address">address</label>
+<input type="text" name="address" id="address" formControlName="address">
+
+<button type="button">Submit</button>
+
+
+</form>  
+</div>
